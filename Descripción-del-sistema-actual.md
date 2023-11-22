@@ -1,0 +1,3 @@
+Plataforma basada en la Web 3.0 para la gestión y organización de eventos festivos en la ciudad de Tlaxiaco utilizando contratos inteligentes de la Web 3.0 y las mejores prácticas de ingeniería de software.
+
+El siguiente sistema consiste en una plataforma online enfocada a la web 3.0 para ofrecer servicios y productos referente a eventos festivos donde las personas que se dediquen a organizar este tipo de eventos puedan encontrar todo lo que lleguen a requerir para los mismos, de igual manera personas que se dediquen a brindar cualquier tipo de producto o servicio podrán tener la oportunidad de anunciarse y de ser contactados por algún cliente que requiera de alguno de ellos.
