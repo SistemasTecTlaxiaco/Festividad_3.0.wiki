@@ -1,5 +1,3 @@
-# Lista de Tablas
-
 Tabla 1 Participantes del proyecto
 
 Tabla 2 Objetivo del Sistema-01
