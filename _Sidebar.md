@@ -1,0 +1,22 @@
+# [HOME](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki)
+Welcome to the Festividad3.0 wiki!
+(falta acabar todo esto)
+# Proyecto Final
+----------------
+## [Portada ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Portada)
+## [Índice](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/%C3%8Dndice)
+## [Lista de Figuras](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Lista-de-Figuras)
+## [Lista de Tablas](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Lista-de-tablas)
+## [Introducción ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Introducci%C3%B3n)
+## [Participantes del Proyecto](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Participantes-en-el-proyecto)
+## [Descripción del Sistema Actual ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Descripci%C3%B3n-del-sistema-actual)
+## [Objetivo del Sistema ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Objetivos-del-sistema)
+## [Catálogo de Requisitos del Sistema](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Cat%C3%A1logo-de-requisitos-del-sistema)
+## [Requisitos de Almacenamiento de Información](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Requisitos-de-almacenamiento-de-informaci%C3%B3n)
+## [Requisitos Funcionales ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Requisitos-funcionales)
+## [Diagrama de Casos de Uso](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Diagramas-de-casos-de-uso)
+## [Definición de Actores](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Definici%C3%B3n-de-actores)
+## [Casos de Uso del Sistema ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Casos-de-uso-del-sistema)
+## [Requisitos No Funcionales ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Requisitos-no-funcionales)
+## [Matriz de Rastreabilidad ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Matriz-de-rastreabilidad-objetivos-requisitos)
+## [Glosario ](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Glosario)
