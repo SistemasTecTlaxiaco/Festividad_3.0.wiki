@@ -1,0 +1,16 @@
+
+![escudos para wiki](https://user-images.githubusercontent.com/71903972/204431511-a0bb57f5-6584-4bf0-97e4-c21458332ced.png)
+
+> > > # **INSTITUTO TECNOLÓGICO DE TLAXIACO**
+> > > ### **DOCENTE:** ING. JOSÉ ALFREDO ROMAN CRUZ
+> > > ### **MATERIA:** GESTIÓN DE PROYECTOS DE SOFTWARE
+> > > ### **CARRERA:** INGENIERÍA EN SISTEMAS COMPUTACIONALES.
+> > > ### **SEMESTRE:** 7US.
+> > > ### **PROYECTO FESTIVIDAD 3.0** 
+> > > ### **DOCUMENTO FINAL DEL SISTEMA**
+> > > ### **Versión 2.0**
+> > > ### **TLAXIACO, OAX A 22 DE NOVIEMBRE DEL 2023**
+> > > ### **REALIZADO POR:** 
+> > > ### * JOSÉ ANTONIO BALBUENA CRUZ
+> > > ### * HEIDI LUCY BAUTISTA SANJUAN
+> > > ### * FEDERICO VICTORIANO SIERRA.
