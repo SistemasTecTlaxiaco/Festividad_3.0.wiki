@@ -3,7 +3,7 @@ Líder de Proyecto / Tester:
 
 Rol: Este miembro sería responsable de liderar el proyecto desde la concepción hasta la implementación, asegurándose de que todas las partes móviles del sistema estén en sintonía.
 Perfil:
-Experiencia en desarrollo web full-stack.
+Experiencia en el testeo de aplicaciones web y móviles.
 Conocimiento profundo de las tecnologías de la Web 3.0 y contratos inteligentes.
 Habilidad para coordinar y liderar un equipo pequeño.
 Comprensión de las mejores prácticas de ingeniería de software y diseño de sistemas escalables.
