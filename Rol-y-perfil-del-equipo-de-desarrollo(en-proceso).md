@@ -9,6 +9,7 @@ Habilidad para coordinar y liderar un equipo pequeño.
 Comprensión de las mejores prácticas de ingeniería de software y diseño de sistemas escalables.
 Habilidades de comunicación efectiva para coordinar con otros miembros del equipo y stakeholders.
 
+
 José Antonio Balbuena Cruz
 Desarrollador Front-End / Diseñador de Experiencia de Usuario (UX):
 
@@ -18,6 +19,7 @@ Experiencia en desarrollo front-end utilizando tecnologías web modernas (HTML, 
 Conocimiento de frameworks y bibliotecas de JavaScript (por ejemplo, React, Angular, Vue).
 Habilidades de diseño UX/UI para crear una interfaz atractiva y amigable.
 Comprensión de los principios de diseño responsivo y adaptativo.
+
 
 Federico Victoriano Sierra
 Desarrollador Back-End / Experto en Contratos Inteligentes:
