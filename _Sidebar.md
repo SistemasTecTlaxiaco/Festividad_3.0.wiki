@@ -23,7 +23,7 @@ Welcome to the Festividad3.0 wiki!
 ## [Matriz de Rastreabilidad](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Matriz-de-rastreabilidad-objetivos-requisitos)
 ## [RoadMap](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Roadmap(en-proceso))
 ## [Plan de Calidad](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Plan-de-calidad(en-proceso))
-## [Tareas del Plan de Calidad (falta agregar)](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Tareas-del-Plan-de-Calidad)
+## [Tareas del Plan de Calidad](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Tareas-del-Plan-de-Calidad)
 ## [Costos de desarrollo del proyecto](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Costos-de-desarrollo-del-proyecto(en-proceso))
 ## [Rol y perfil del equipo de desarrollo](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Rol-y-perfil-del-equipo-de-desarrollo(en-proceso))
 ## [Diagrama de Clases](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Diagrama-de-clases(en-proceso))
