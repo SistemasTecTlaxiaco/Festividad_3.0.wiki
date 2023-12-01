@@ -3,11 +3,10 @@ REQUISITOS:
 <body>
 <!--StartFragment-->
 
-OBJ-01 | Gestionar los productos y servicios para eventos festivos
+Nombre | Fuente
 -- | --
-Descripción | El sistema deberá gestionar la información de los productos o servicios que ofrecen para eventos festivos, así como su disponibilidad, productos o servicios adquiridos, cancelaciones etc.
-Estabilidad | alta
-Comentarios | Se le asignarán una cierta cantidad de puntos por cada adquisición de algún producto o servicio
+Plan de desarrollo: | Administración de proyectos específicos
+
 
 <!--EndFragment-->
 </body>
