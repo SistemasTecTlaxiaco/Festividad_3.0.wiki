@@ -5,7 +5,12 @@ REQUISITOS:
 
 Nombre | Fuente
 -- | --
-Plan de desarrollo:  - Descripción del Producto - Entrevistas - Equipo de trabajo - Definición de requerimientos - Validación con el cliente | Administración de proyectos específicos
+Plan de desarrollo:  
+- Descripción del Producto 
+- Entrevistas 
+- Equipo de trabajo 
+- Definición de requerimientos 
+- Validación con el cliente | Administración de proyectos específicos
 
 
 <!--EndFragment-->
