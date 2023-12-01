@@ -25,7 +25,7 @@ Welcome to the Festividad3.0 wiki!
 ## [Plan de Calidad](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Plan-de-calidad(en-proceso))
 ## [Tareas del Plan de Calidad (falta agregar)](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Matriz-de-rastreabilidad-objetivos-requisitos(en-proceso))
 ## [Costos de desarrollo del proyecto](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Costos-de-desarrollo-del-proyecto(en-proceso))
-## [Rol y perfil del equipo de desarrollo (falta agregar)](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Costos-de-desarrollo-del-proyecto(en-proceso))
+## [Rol y perfil del equipo de desarrollo](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Rol-y-perfil-del-equipo-de-desarrollo(en-proceso))
 ## [Diagrama de Clases](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Diagrama-de-clases(en-proceso))
 ## [Repositorio de Desarrollo](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Repositorio-de-desarrollo(en-proceso))
 ## [Metodología de desarrollo (falta agregar)](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Metodolog%C3%ADa-de-desarrollo(en-proceso))
