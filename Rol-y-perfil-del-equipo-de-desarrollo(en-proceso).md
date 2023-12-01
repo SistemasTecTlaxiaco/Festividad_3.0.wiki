@@ -2,7 +2,7 @@ Heidi Lucy Bautisa Sanjuan
 Líder de Proyecto / Tester:
 
 Rol: Este miembro sería responsable de liderar el proyecto desde la concepción hasta la implementación, asegurándose de que todas las partes móviles del sistema estén en sintonía.
-Perfil:
+<br>Perfil:
 Experiencia en el testeo de aplicaciones web y móviles.
 Conocimiento profundo de las tecnologías de la Web 3.0 y contratos inteligentes.
 Habilidad para coordinar y liderar un equipo pequeño.
@@ -14,7 +14,7 @@ José Antonio Balbuena Cruz
 Desarrollador Front-End / Diseñador de Experiencia de Usuario (UX):
 
 Rol: Este miembro se enfocaría en la interfaz de usuario, asegurando una experiencia de usuario atractiva y fácil de usar.
-Perfil:
+<br>Perfil:
 Experiencia en desarrollo front-end utilizando tecnologías web modernas (HTML, CSS, JavaScript).
 Conocimiento de frameworks y bibliotecas de JavaScript (por ejemplo, React, Vue).
 Habilidades de diseño UX/UI para crear una interfaz atractiva y amigable.
@@ -25,7 +25,7 @@ Federico Victoriano Sierra
 Desarrollador Back-End / Experto en Contratos Inteligentes:
 
 Rol: Este miembro sería responsable de la lógica de negocio, la gestión de datos y la implementación de contratos inteligentes en la plataforma.
-Perfil:
+<br>Perfil:
 Experiencia en desarrollo back-end, tanto en el desarrollo de videojuegos, entornos web como en el desarrollo de aplicaciones móviles.
 Conocimiento sólido de tecnologías relacionadas con contratos inteligentes en la Web 3.0 (por ejemplo, Near e ICP).
 Familiaridad con bases de datos y sistemas de gestión de datos.
