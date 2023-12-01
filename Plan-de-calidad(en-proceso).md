@@ -1,9 +1,9 @@
 <html>
 <body>
 <!--StartFragment-->
-Nombre | Fuente
+Nombre | Plan de Desarrollo: Descripción del Producto Entrevistas Equipo de trabajo Definición de requerimientos Validación con el cliente
 -- | --
-Plan de Desarrollo: Descripción del Producto Entrevistas Equipo de trabajo Definición de requerimientos Validación con el cliente | Administración de Proyectos Específicos
+Fuente | Administración de Proyectos Específicos
 <!--EndFragment-->
 </body>
 </html>
@@ -34,3 +34,4 @@ Configuración de software | El canister se está trabajando en Visual Studio oc
 
 Diagrama de flujo
 
+Ilustración  Diagrama de flujo 
