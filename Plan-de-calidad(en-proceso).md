@@ -6,8 +6,12 @@ Entradas
 <!--StartFragment-->
 Nombre | Fuente
 -- | --
-Plan de Desarrollo: Descripción del Producto Entrevistas Equipo de trabajo Definición de requerimientos Validación con el cliente | Administración de Proyectos Específicos
-
+Plan de Desarrollo: | Administración de Proyectos Específicos
+Descripción del Producto |
+Entrevistas |
+Equipo de trabajo |
+Definición de requerimientos |
+Validación con el cliente  | 
 <!--EndFragment-->
 </body>
 </html>
