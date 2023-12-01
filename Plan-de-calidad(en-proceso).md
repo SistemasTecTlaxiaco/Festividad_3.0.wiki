@@ -16,7 +16,7 @@ Entradas
 <html>
 <body>
 <!--StartFragment-->
-**Nombre** | **Fuente**|
+|**Nombre** | **Fuente**|
 |-- | --|
 |Plan de Desarrollo: 
 |Descripción del Producto 
