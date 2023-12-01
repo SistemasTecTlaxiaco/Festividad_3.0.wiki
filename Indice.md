@@ -7,7 +7,7 @@
 ## [Descripción del Sistema Actual](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Descripci%C3%B3n-del-sistema-actual)
 ## [Modelo de Negocios](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Modelo-de-negocios)
 ## [Objetivo del Sistema](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Objetivos-del-sistema)
-## [Contrato de lanzamiento del equipo de desarrollo](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Contrato-de-lanzamiento-del-equipo-de-desarrollo(en proceso))
+## [Contrato de lanzamiento del equipo de desarrollo](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Contrato-de-lanzamiento-del-equipo-de-desarrollo(en-proceso))
 ## [Catálogo de Requisitos del Sistema](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Cat%C3%A1logo-de-requisitos-del-sistema)
 ## [Requisitos de Almacenamiento de Información](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Requisitos-de-almacenamiento-de-informaci%C3%B3n)
 ## [Requisitos Funcionales](https://github.com/SistemasTecTlaxiaco/Festividad3.0/wiki/Requisitos-funcionales)
