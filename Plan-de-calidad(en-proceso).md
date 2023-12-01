@@ -1,23 +1,13 @@
 REQUISITOS: 
-<html>
-<body>
-<!--StartFragment-->
 
-Nombre | Fuente
--- | --
-Plan de desarrollo:  <br>- Descripción del Producto <br>- Entrevistas <br>- Equipo de trabajo <br>- Definición de requerimientos <br>- Validación con el cliente | Administración de proyectos específicos
-
-
-<!--EndFragment-->
-</body>
-</html>
 Entradas 
 <html>
 <body>
 <!--StartFragment-->
+
 Nombre | Fuente
 -- | --
-Plan de Desarrollo: | Administración de Proyectos Específicos
+Plan de desarrollo:  <br>• Descripción del Producto <br>• Entrevistas <br>• Equipo de trabajo <br>• Definición de requerimientos <br>• Validación con el cliente | Administración de proyectos específicos
 <!--EndFragment-->
 </body>
 </html>
