@@ -16,14 +16,14 @@ Entradas
 <html>
 <body>
 <!--StartFragment-->
-Nombre | Fuente
--- | --
-Plan de Desarrollo: 
-Descripción del Producto 
-Entrevistas 
-Equipo de trabajo 
-Definición de requerimientos 
-Validación con el cliente  | Administración de Proyectos Específicos
+**Nombre** | **Fuente**|
+|-- | --|
+|Plan de Desarrollo: 
+|Descripción del Producto 
+|Entrevistas 
+|Equipo de trabajo 
+|Definición de requerimientos 
+|Validación con el cliente  | Administración de Proyectos Específicos
 <!--EndFragment-->
 </body>
 </html>
