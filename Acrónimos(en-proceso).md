@@ -1,1 +1,10 @@
-(pendiente)
+- WEBFEST3.0: Web para Eventos Festivos en la Web 3.0
+- ORG3VENT: Organizador de Eventos en la Web 3.0
+- CON3CTR: Conecta en la Web 3.0 para Contratos
+- FESTHUB: Hub de Festividades en la Web 3.0
+- SMARTEVENT3.0: Eventos Inteligentes en la Web 3.0
+- W3EVENT: Eventos en la Web 3.0
+- CITIWAVE: Ciudad Web 3.0 de Eventos
+- WEBORG3: Organizador en la Web 3.0
+- PR3PARE: Preparación de Eventos en la Web 3.0
+- 3CROWDS: 3 Comunidades para Organizar y Desarrollar Servicios
