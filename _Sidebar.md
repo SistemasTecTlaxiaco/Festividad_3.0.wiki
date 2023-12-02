@@ -28,7 +28,7 @@ Welcome to the Festividad3.0 wiki!
 ## [Rol y perfil del equipo de desarrollo](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Rol-y-perfil-del-equipo-de-desarrollo(en-proceso))
 ## [Diagrama de Clases](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Diagrama-de-clases(en-proceso))
 ## [Repositorio de Desarrollo](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Repositorio-de-desarrollo(en-proceso))
-## [Metodología de desarrollo (falta agregar)](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Metodolog%C3%ADa-de-desarrollo(en-proceso))
+## [Metodología de desarrollo](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Metodolog%C3%ADa-de-desarrollo(en-proceso))
 ## [Sprint 1 (falta agregar)](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Sprint-1(en-proceso))
 ## [Sprint 2 (falta agregar)](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Sprint-2(en-proceso))
 ## [Sprint 3 (falta agregar)](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Sprint-3(en-proceso))
