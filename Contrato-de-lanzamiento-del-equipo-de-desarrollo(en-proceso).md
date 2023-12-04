@@ -1,14 +1,18 @@
-                                                           REUNIDOS 
+ REUNIDOS 
 
-                                                                                                   En Heroica Ciudad de Tlaxiaco a 27 de Noviembre de 2023 
+ En Heroica Ciudad de Tlaxiaco a 27 de Noviembre de 2023 
 
-DE UNA PARTE: 
+ DE UNA PARTE: 
 
-PROMASTER AND INNNOVATION (en adelante, PROMASTER AND INNNOVATION) con CIF A12345678, con domicilio en Calle Llano Yosobe s/n, Código Postal: 69800 de Heroica Ciudad de Tlaxiaco, inscrita en Hacienda y en su nombre y representación Srta.  Heidi Lucy Bautista Sanjuan, actuando en calidad de Líder de Proyecto, según Escritura. 
+ PROMASTER AND INNNOVATION (en adelante, PROMASTER AND INNNOVATION) con CIF A12345678, con domicilio en Calle Llano Yosobe s/n, Código Postal: 69800 de 
+ Heroica Ciudad de Tlaxiaco, inscrita en Hacienda y en su nombre y representación Srta.  Heidi Lucy Bautista Sanjuan, actuando en calidad de Líder de 
+ Proyecto, según Escritura. 
 
-Y DE OTRA: 
+ Y DE OTRA: 
 
-Crafting (en adelante, EMPRESA CLIENTE) con CIF B87654321, con domicilio en Llano Yosobe s/n, Código Postal: 69800 69800 69800 de Heroica Heroica Heroica Ciudad de Tlaxiaco de Tlaxiaco de Tlaxiaco, inscrita en Hacienda y en su nombre y representación D. Leonardo Martínez González, actuando en calidad de dueño de la empresa, según Escritura. 
+ Crafting (en adelante, EMPRESA CLIENTE) con CIF B87654321, con domicilio en Llano Yosobe s/n, Código Postal: 69800 69800 69800 de Heroica Heroica 
+ Heroica Ciudad de Tlaxiaco de Tlaxiaco de Tlaxiaco, inscrita en Hacienda y en su nombre y representación D. Leonardo Martínez González, actuando en 
+ calidad de dueño de la empresa, según Escritura. 
 
  
 
