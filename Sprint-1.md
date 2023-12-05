@@ -1,11 +1,4 @@
-Definición de Arquitectura y Configuración (Semanas 1-2)*
+Desarrollo Backend y Frontend (Semanas 3-10)
 
-- Semana 1: Definición de Arquitectura
-
-Diseñar los canisters para los proveedores, usuarios y productos
-Crear una documentación detallada de la arquitectura en Motoko e ICP
-
-- Semana 2: Configuración Inicial del Proyecto
-
-Configurar un repositorio de control de versiones para GitHub
-Configurar el entorno de desarrollo con Motoko y React
+Semana 3-4: Desarrollo de la Funcionalidad de Registro de Usuarios (Sprint 1)
+Historia de Usuario 1: Como usuario, quiero registrarme en la plataforma para acceder a servicios y productos relacionados con eventos festivos en la dapp para ICP. Implementa la funcionalidad de registro de usuarios y autenticación segura en ICP
