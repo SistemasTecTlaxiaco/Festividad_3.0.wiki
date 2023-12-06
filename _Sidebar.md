@@ -35,5 +35,5 @@ Welcome to the Festividad3.0 wiki!
 ## [Sprint 3](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Sprint-3)
 ## [Sprint 4](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Sprint-4)
 ## [Conclusión](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Conclusi%C3%B3n)
-## [Anexos Cierre (Acta de acuerdo de las reuniones)](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Anexos-Cierre)
+## [Anexos Cierre (Acta de acuerdo de las reuniones) (falta agregar)](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Anexos-Cierre)
 ## [Acrónimos](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Acr%C3%B3nimos)
