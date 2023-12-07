@@ -17,7 +17,7 @@ Welcome to the Festividad3.0 wiki!
 ## [Catálogo de Requisitos del Sistema](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Cat%C3%A1logo-de-requisitos-del-sistema)
 ## [Requisitos de Almacenamiento de Información](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Requisitos-de-almacenamiento-de-informaci%C3%B3n)
 ## [Requisitos Funcionales](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Requisitos-funcionales)
-## [Diagrama de Casos de Uso](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Diagramas-de-casos-de-uso)
+## [Diagrama de Casos de Uso](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Diagrama-de-casos-de-uso)
 ## [Definición de Actores](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Definici%C3%B3n-de-actores)
 ## [Casos de Uso del Sistema](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Casos-de-uso-del-sistema)
 ## [Requisitos No Funcionales](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Requisitos-no-funcionales)
