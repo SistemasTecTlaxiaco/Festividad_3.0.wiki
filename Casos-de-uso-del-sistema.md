@@ -1,6 +1,6 @@
 ![image](https://user-images.githubusercontent.com/71903972/204690176-68022eab-a969-4046-8b63-21ef3c991ad7.png)
 
-Ilustración 24: Modelo de Casos de uso
+Ilustración 30: Modelo de Casos de uso
 
 
 # RF-01 Alta de usuarios
