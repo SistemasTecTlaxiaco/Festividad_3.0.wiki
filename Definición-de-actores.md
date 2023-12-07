@@ -1,6 +1,6 @@
 ![Actor usuario-cliente](https://user-images.githubusercontent.com/71903972/204453546-98ef4ff9-2953-4eba-af87-80b5b93102d7.png)
 
-Ilustración ?: Usuario-Cliente
+Ilustración 28: Usuario-Cliente
 
 # ACT-01 Usuario-Cliente
 
@@ -676,7 +676,7 @@ Tabla 26 Definición del Actor Usuario-Cliente
 
 ![Actor usuario-proveedor](https://user-images.githubusercontent.com/71903972/204453569-d57b50d2-175a-454f-bbea-93a4ca18674a.png)
 
-Ilustración ?: Usuario-Proveedor
+Ilustración 29: Usuario-Proveedor
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
