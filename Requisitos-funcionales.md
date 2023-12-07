@@ -1,12 +1,12 @@
 ![Requisitos Funcionales](https://user-images.githubusercontent.com/71903972/206292063-88d084f1-5b84-4212-8863-2fcfbe96df6b.png)
 
-Ilustración 10: Requisitos funcionales
+Ilustración 9: Requisitos funcionales
 
 # RF-01 Alta de usuarios
 
 ![RF-01 Ingresar datos del usuario](https://user-images.githubusercontent.com/71903972/206292411-14005e9c-d448-4906-a805-e184e492cecc.png)
 
-Ilustración 11: RF-01 Alta de usuarios
+Ilustración 10: RF-01 Alta de usuarios
 
 
 <html>
@@ -47,7 +47,7 @@ Tabla 10 Requisito Funcional-01
 
 ![RF-02 Baja del Usuario](https://user-images.githubusercontent.com/71903972/206285807-eb303d26-214d-49f1-bc2c-b93cb25a4023.png)
 
-Ilustración 12: RF-02 Baja de usuarios
+Ilustración 11: RF-02 Baja de usuarios
 
 <html>
 <body>
@@ -83,7 +83,7 @@ Tabla 11 Requisito Funcional-02
 
 ![Actualizar datos del usuario](https://user-images.githubusercontent.com/71903972/204660961-4b9ced5a-3863-4307-9479-aad75643eb37.png)
 
-Ilustración 13: RF-03 Actualizar datos del Usuario
+Ilustración 12: RF-03 Actualizar datos del Usuario
 
 
 <html>
@@ -123,7 +123,7 @@ Tabla 12 Requisito Funcional-03
 
 ![Buscar usuario](https://user-images.githubusercontent.com/71903972/204661029-d1a0bda2-3463-4bc0-a91f-7ced5e6abc54.png)
 
-Ilustración 14: RF-04 Buscar Usuario
+Ilustración 13: RF-04 Buscar Usuario
 
 
 <html>
@@ -162,7 +162,7 @@ Tabla 13 Requisito Funcional-04
 
 ![RF-05 Verificar Cuenta del Usuario](https://user-images.githubusercontent.com/71903972/206286212-46e2d13e-66c7-40dc-bf58-31c7e737cdf2.png)
 
-Ilustración 15: RF-05 Verificar de cuenta de usuario
+Ilustración 14: RF-05 Verificar de cuenta de usuario
 
 
 <html>
@@ -201,7 +201,7 @@ Tabla 14 Requisito Funcional-05
 
 ![RF-06 Identificación del Usuario](https://user-images.githubusercontent.com/71903972/206286578-bb517073-d052-44ad-bba5-147bb624eea2.png)
 
-Ilustración 16: RF-06 Identificación de usuario
+Ilustración 15: RF-06 Identificación de usuario
 
 
 <html>
@@ -239,7 +239,7 @@ Casos de uso para el subsistema Festividad 3.0 (Proveedor):
 
 ![RF-07 Registro de datos del evento](https://user-images.githubusercontent.com/71903972/206286940-e5d7334e-a53c-40d2-8d66-03a2ae6f59a6.png)
 
-Ilustración 17: RF-07 Registro de datos del evento
+Ilustración 16: RF-07 Registro de datos del evento
 
 
 <html>
@@ -278,7 +278,7 @@ Tabla 16 Requisito Funcional-07
 
 ![RF-08 Eliminar datos del evento](https://user-images.githubusercontent.com/71903972/206287265-11c7a124-6818-4bcc-910b-711d7b9324f3.png)
 
-Ilustración 18: RF-08 Eliminar datos del evento
+Ilustración 17: RF-08 Eliminar datos del evento
 
 
 <html>
@@ -316,7 +316,7 @@ Tabla 17 Requisito Funcional-08
 
 ![RF-09 Actualizar datos del evento](https://user-images.githubusercontent.com/71903972/206287547-5be0950b-595e-4889-bd66-f2be23a518b7.png)
 
-Ilustración 19: RF-09 Actualizar datos del evento
+Ilustración 18: RF-09 Actualizar datos del evento
 
 
 <html>
@@ -355,7 +355,7 @@ Tabla 18 Requisito Funcional-09
 
 ![RF-10 Buscar evento](https://user-images.githubusercontent.com/71903972/206287914-0e7d86a2-5cf0-49c2-9628-26f945c9b5f1.png)
 
-Ilustración 20: RF-10 Buscar Evento
+Ilustración 19: RF-10 Buscar Evento
 
 
 <html>
@@ -391,7 +391,7 @@ Tabla 19 Requisito Funcional-10
 
 ![RF-11 Autorizar evento](https://user-images.githubusercontent.com/71903972/206288129-51187101-9a8a-4ecb-a44c-4e80e420c88d.png)
 
-Ilustración 21: RF-11 Autorizar evento
+Ilustración 20: RF-11 Autorizar evento
 
 
 <html>
@@ -430,7 +430,7 @@ Tabla 20 Requisito Funcional-11
 
 ![RF-12 Dar de baja del evento](https://user-images.githubusercontent.com/71903972/206288301-53774872-75f4-4b40-8ed2-4744c9937ec3.png)
 
-Ilustración 22: RF-12 Dar de baja el evento
+Ilustración 21: RF-12 Dar de baja el evento
 
 
 <html>
@@ -471,7 +471,7 @@ Casos de uso del subsistema Festividad 3.0 (Clientes).
 
 ![RF-13 Buscar eventos (clientes)](https://user-images.githubusercontent.com/71903972/206291788-dbbcd490-94a9-4ebc-ab4a-8a754e7a4190.png)
 
-Ilustración 23: RF-13 Buscar eventos (clientes)
+Ilustración 22: RF-13 Buscar eventos (clientes)
 
 
 <html>
@@ -506,7 +506,7 @@ Tabla 22 Requisito Funcional-13
 
 ![RF-14 Identificación del evento](https://user-images.githubusercontent.com/71903972/206291837-ee5e9daa-3f1a-4bbc-9a94-49bb8ef7f6b8.png)
 
-Ilustración 24: RF-14 Identificación de eventos (proveedor)
+Ilustración 23: RF-14 Identificación de eventos (proveedor)
 
 
 <html>
@@ -542,7 +542,7 @@ Tabla 23 Requisito Funcional-14
 
 ![RF-15 Calendarización del evento](https://user-images.githubusercontent.com/71903972/206291940-624012eb-9b4f-49f7-be1b-545c0780d304.png)
 
-Ilustración 25: RF-15 Calendarización del evento (cliente)
+Ilustración 24: RF-15 Calendarización del evento (cliente)
 
 
 <html>
@@ -580,7 +580,7 @@ Tabla 24 Requisito Funcional-15
 
 ![RF-16 Pago del evento](https://user-images.githubusercontent.com/71903972/206291989-e492047a-d865-40b6-815f-1470edd8ca80.png)
 
-Ilustración 26: RF-16 Pago del evento(cliente)
+Ilustración 25: RF-16 Pago del evento(cliente)
 
 
 <html>
