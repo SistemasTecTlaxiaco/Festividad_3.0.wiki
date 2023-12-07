@@ -38,3 +38,5 @@ Semana 12 (15 al 17 de Noviembre) | Entrega final y Onboarding de los primeros u
 <!--EndFragment-->
 </body>
 </html>
+
+Tabla 35 Costos de desarrollo
