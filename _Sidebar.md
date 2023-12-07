@@ -7,7 +7,7 @@ Welcome to the Festividad3.0 wiki!
 ## [Portada](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Portada)
 ## [Indice](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Indice)
 ## [Lista de figuras (falta actualizar)](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Lista-de-Figuras)
-## [Lista de Tablas (falta actualizar)](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Lista-de-Figuras)
+## [Lista de Tablas (falta actualizar)](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Lista-de-tablas)
 ## [Introducción](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Introducci%C3%B3n)
 ## [Participantes del Proyecto](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Participantes-del-proyecto)
 ## [Descripción del Sistema Actual](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Descripci%C3%B3n-del-sistema-actual)
