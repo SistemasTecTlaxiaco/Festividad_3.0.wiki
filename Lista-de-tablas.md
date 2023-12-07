@@ -57,3 +57,15 @@ Tabla 28 Requisito no funcional-01
 Tabla 29 Requisito no funcional-02
 
 Tabla 30 Requisito no funcional-03
+
+Tabla 31 Entradas de la fase de requisitos
+
+Tabla 32 Salidas de la fase de requisitos
+
+Tabla 33 Salidas de la fase de análisis y diseño
+
+Tabla 34 Salidas de la fase de construcción
+
+Tabla 35 Costos de desarrollo
+
+Tabla 36 Diagrama de Clases
