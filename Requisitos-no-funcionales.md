@@ -1,12 +1,12 @@
 ![Requisitos no funcionales](https://user-images.githubusercontent.com/71903972/204458823-93b53343-31c1-4f0a-b966-7c1c3f04e47c.png)
 
-Requisitos no funcionales
+Ilustración 31: Requisitos no funcionales
 
 # RNF-01 Eficiencia
 
 ![RNF-01 Eficiencia](https://user-images.githubusercontent.com/71903972/204458237-47f55c40-53f0-4bff-a2a9-3d49d59dab92.png)
 
-Ilustración 25: RNF-01 Eficiencia
+Ilustración 32: RNF-01 Eficiencia
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
@@ -677,7 +677,7 @@ Tabla 28 Requisito no funcional-01
 
 ![RNF-02 Seguridad lógica y de datos](https://user-images.githubusercontent.com/71903972/204458269-7c5ec7e5-258f-48c9-b769-76df2425dceb.png)
 
-Ilustración 26: RNF-02 Seguridad lógica y de datos
+Ilustración 33: RNF-02 Seguridad lógica y de datos
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
@@ -1348,7 +1348,7 @@ Tabla 29 Requisito no funcional-02
 
 ![RNF-03 Usabilidad](https://user-images.githubusercontent.com/71903972/204458291-ba2e7c40-0653-45ec-be67-c5d5b4c01611.png)
 
-Ilustración 27: RNF-03 Usabilidad
+Ilustración 34: RNF-03 Usabilidad
 
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:w="urn:schemas-microsoft-com:office:word"
