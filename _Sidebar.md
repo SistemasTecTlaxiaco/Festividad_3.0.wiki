@@ -21,7 +21,7 @@ Welcome to the Festividad3.0 wiki!
 ## [Definición de Actores](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Definici%C3%B3n-de-actores)
 ## [Casos de Uso del Sistema](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Casos-de-uso-del-sistema)
 ## [Requisitos No Funcionales](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Requisitos-no-funcionales)
-## [Matriz de Rastreabilidad](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Matriz-de-rastreabilidad-objetivos-requisitos)
+## [Matriz de Rastreabilidad](hhttps://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Matriz-de-rastreabilidad)
 ## [RoadMap](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Roadmap)
 ## [Plan de Calidad](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Plan-de-calidad)
 ## [Tareas del Plan de Calidad](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/wiki/Tareas-del-Plan-de-Calidad)
