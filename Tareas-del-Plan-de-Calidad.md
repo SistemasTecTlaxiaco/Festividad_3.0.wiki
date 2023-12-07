@@ -12,6 +12,7 @@ Plan de desarrollo:  <br>• Descripción del Producto <br>• Entrevistas <br>�
 </body>
 </html>
 
+Tabla 31 Entradas de la fase de requisitos
 
 
 Salidas 
@@ -26,6 +27,8 @@ Documento de especificación de requerimientos (DRS) | Introducción:  El sigu
 <!--EndFragment-->
 </body>
 </html>
+
+Tabla 32 Salidas de la fase de requisitos
 
 ANÁLISIS Y DISEÑO 
 
@@ -42,6 +45,8 @@ Análisis y Diseño | Arquitectónica: <br>El sistema está dividido en diverso
 </body>
 </html>
 
+Tabla 33 Salidas de la fase de análisis y diseño
+
 Construcción
 <html>
 <body>
@@ -56,3 +61,5 @@ Configuración de software | El canister se está trabajando en Visual Studio oc
 <!--EndFragment-->
 </body>
 </html>
+
+Tabla 34 Salidas de la fase de construcción
