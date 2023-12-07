@@ -65,4 +65,4 @@ Tabla 5 Objetivo del sistema-04
 # Diagrama de los objetivos del sistema: 
 
 ![Diagrama de Objetivos del sistema](https://user-images.githubusercontent.com/71903972/204407795-f18791a1-4658-4094-9a6e-bf3ad7944cc0.png)
-Ilustración 1: Diagrama de los objetivos del sistema 
+Ilustración 2: Diagrama de los objetivos del sistema 
