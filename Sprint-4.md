@@ -4,7 +4,7 @@ Historia de Usuario 4: Como usuario, quiero una interfaz de usuario intuitiva y 
 Diseña la interfaz de usuario atractiva y fácil de usar.
 
 Codificación
-![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/b18bb27e-4e7a-41d2-862b-cc4d6655ba5f)
+
 ![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/4ab755ac-f9c0-44b7-b9ac-287faebf5b7f)
 ![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/9aa8c76c-1f02-431e-83e4-b276f86dae7f)
 ![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/e5e72579-58b1-46f3-b12f-3c5079736efb)
