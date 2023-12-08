@@ -11,6 +11,6 @@ Codificación
 ![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/9ac486cb-82e5-4300-bf20-e03ec363907c)
 
 Diseño
-
+![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/93af1638-4faa-4c76-a599-153932eb6d42)
 
 Pruebas
