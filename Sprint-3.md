@@ -1,7 +1,8 @@
 Semana 7-8: Desarrollo de la Funcionalidad de Búsqueda y Transacciones (Sprint 3)
 
+Historia de Usuario 3: Como usuario, quiero poder buscar servicios y productos relacionados con eventos festivos en la dapp para ICP.
+Desarrolla la funcionalidad de búsqueda y resultados precisos.
 
-Implementa la funcionalidad de reserva de servicios y protección de información de pago.
 
 Codificación
 
