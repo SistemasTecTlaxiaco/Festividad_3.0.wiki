@@ -14,5 +14,7 @@ Codificación
 
 Diseño
 
+![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/1dc394a5-5365-4ab3-a01b-3f6e8fdf3a72)
+
 
 Pruebas
