@@ -5,6 +5,7 @@ Historia de Usuario 1: Como usuario, quiero registrarme en la plataforma para ac
 
 
 Codificación
+
 ![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/cb52edf4-29e3-4c30-9a49-733a0d2d0963)
 ![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/e7b002c6-d951-4ead-b2bf-c9480ea8cb33)
 ![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/9ac486cb-82e5-4300-bf20-e03ec363907c)
