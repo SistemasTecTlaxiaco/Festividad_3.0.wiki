@@ -16,6 +16,4 @@ Historia de Usuario 2: Como proveedor, quiero poder registrar, actualizar y elim
 
 
 # Pruebas
-![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71857813/298002a0-664c-4105-b35d-2578a8cfef10)
-![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71857813/6305b356-b867-45c1-9601-cab56a897cae)
-![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71857813/cdaff78c-07c3-4ca3-9789-bfdbc3763dfc)
+
