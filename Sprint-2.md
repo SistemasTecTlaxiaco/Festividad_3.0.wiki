@@ -7,6 +7,10 @@ Función Clave: Desarrolla una función de transferencia de criptomonedas en la 
 
 Codificación
 
+![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/646bee8e-e26d-49c9-9563-5ceaaf51a4de)
+
+![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/86e0ca68-b24a-41ed-ac33-eca76739857b)
+
 
 Diseño
 
