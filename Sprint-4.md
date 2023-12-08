@@ -3,7 +3,7 @@ Semana 9-10: Desarrollo Frontend (Sprint 4)
 Historia de Usuario 4: Como usuario, quiero una interfaz de usuario intuitiva y atractiva para navegar por la dapp para ICP.
 Diseña la interfaz de usuario atractiva y fácil de usar.
 
-Codificación
+# Codificación
 
 ![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/4ab755ac-f9c0-44b7-b9ac-287faebf5b7f)
 ![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/9aa8c76c-1f02-431e-83e4-b276f86dae7f)
@@ -15,7 +15,7 @@ Codificación
 ![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/5648f7b0-6ddc-4acc-a5d1-10cd1f49da51)
 
 
-Diseño
+# Diseño
 
 ![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/2b334f01-eb0d-4fad-981f-5a1b31bf38b6)
 ![image](https://github.com/SistemasTecTlaxiaco/Festividad_3.0/assets/71903972/9c262d9e-0108-44fa-afbb-66e5d2d30f12)
