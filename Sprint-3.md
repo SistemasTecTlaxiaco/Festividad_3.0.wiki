@@ -1,6 +1,6 @@
 Semana 7-8: Desarrollo de la Funcionalidad de Búsqueda y Transacciones (Sprint 3)
 
-Historia de Usuario 3: Como proveedor, quiero poder registrar, actualizar y eliminar mis productos o servicios en la plataforma para que puedan accesar a ellos.
+
 Implementa la funcionalidad de reserva de servicios y protección de información de pago.
 
 Codificación
